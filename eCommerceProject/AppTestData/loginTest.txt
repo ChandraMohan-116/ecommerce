@@ -1,0 +1,10 @@
+username=admin
+password=admin123
+environment=UAT
+
+
+firstname = Jhon parker
+lastname = mark
+city = Newyork
+State = NY
+Country = UnitedStatesOfAmerica

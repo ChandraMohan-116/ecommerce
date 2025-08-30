@@ -1,0 +1,30 @@
+{
+  "name": "John Doe",
+  "age": 28,
+  "email": "john.doe@example.com",
+  "isEmployed": true,
+  "address": {
+    "street": "123 Main St",
+    "city": "Texas",
+	"state":"NewJersy",
+	"pincode":1234567
+  },
+  
+  
+  "window": {
+        "title": "Sample Konfabulator Widget",
+        "name": "main_window",
+        "width": 500,
+        "height": 500
+    },
+  
+   "skills": ["Java", "SQL", "JavaScript"],
+   "course":["selenium","java","MySQL","JIRA"]
+}
+
+
+
+
+
+
+
